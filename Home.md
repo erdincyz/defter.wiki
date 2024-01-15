@@ -12,7 +12,7 @@
 - Fare imleci nesne üzerinde iken **CTRL + SHIFT + Fare tekerleği** ile nesneler büyütülüp küçültülebilir.
 
 
-- Fare imleci nesne üzerinde iken **ALT + Fare tekerleği** ile nesnenin transparanlığı değiştirilebilir.
+- Fare imleci nesne üzerinde iken **ALT + Fare tekerleği** ile nesnenin arkaplan transparanlığı değiştirilebilir.
 
 
 - Fare imleci nesne üzerinde iken **SHIFT + ALT + Fare tekerleği** ile nesnenin çizgi transparanlığı değiştirilebilir.
