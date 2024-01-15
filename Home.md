@@ -55,7 +55,7 @@
 ---
 
 ### Yazi Nesnesi
-- **CTRL + çift tık** = Nesne kutusunu yazıya gore daraltır.
+- **CTRL + çift tık** = Nesne kutusunu yazıya göre daraltır.
 
 
 ---
@@ -95,10 +95,10 @@
 - **Ctrl + Alt + Shift + Fare tekeri** =  Yazı boyutunu değiştirir.
 
 
-- Çizilmiş okun başındaki ve sonundaki notkalar ile oku düzenlerken  **CTRL** tuşu oku belli açılara sabitler.
+- Çizilmiş okun başındaki ve sonundaki noktalar ile oku düzenlerken  **CTRL** tuşu oku belli açılara sabitler.
 
 
-- Çizilmiş okun başındaki ve sonundaki notkalar ile oku düzenlerken  **SHIFT** tuşu okun o anki açısnı sabitler.
+- Çizilmiş okun başındaki ve sonundaki noktalar ile oku düzenlerken  **SHIFT** tuşu okun o anki açısını sabitler. Böylece aynı doğrultuda ok uzaltılıp kısaltılabilir.
 ---
 
 ### Stiller Paneli
