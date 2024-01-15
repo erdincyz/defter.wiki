@@ -7,6 +7,7 @@
 
 - **CTRL + Fare tekerleği** ile sahne yakınlaştırılıp uzaklaştırılabilir.
 
+- Fare imleci nesne üzerinde iken **SHIFT + Fare tekerleği** ile nesnenin yazı boyutu değiştirilebilir.
 
 - Fare imleci nesne üzerinde iken **CTRL + SHIFT + Fare tekerleği** ile nesneler büyütülüp küçültülebilir.
 
@@ -20,10 +21,8 @@
 - Fare imleci nesne üzerinde iken **CTRL + SHIFT + Fare tekerleği** ile nesnenin yazı transparanlığı değiştirilebilir.
 
 
-- Fare imleci nesne üzerinde iken **CTRL + SHIFT + ALT + Fare tekerleği** ile nesnenin yazı boyutu değiştirilebilir.
+- Fare imleci nesne üzerinde iken **CTRL + SHIFT + ALT + Fare tekerleği** ile nesne döndürülebilir.
 
-
-- Fare imleci nesne üzerinde iken **SHIFT + Fare tekerleği** ile nesne döndürülebilir.
 
 ---
 
